@@ -173,6 +173,21 @@ cv:
     - name: Outstanding Academic Achievement Award, George Mason University
       date: 2008
     Peer-Reviewed Publications:
+    - title: 'Effects of cooking with liquefied petroleum gas or biomass on lung function in adult Peruvian women:
+        A randomized controlled trial'
+      authors:
+      - Emetu SA
+      - Yang M
+      - Nicolaou L
+      - '**Kephart JL**'
+      - Fandiño-Del-Río M
+      - Wise RA
+      - Williams KN
+      - Steenland K
+      - Koehler K
+      - Checkley W
+      journal: Thorax (in press)
+      date: 2026
     - title: Mortality and healthcare services in Pennsylvania state prisons following extreme ambient temperatures
       authors:
       - Jahn JL
@@ -1034,20 +1049,6 @@ cv:
       - Pérez-Ferrer C
       journal: Under review
       mentees: Jimenez-Ortiz CM
-    - title: 'Effects of cooking with liquefied petroleum gas or biomass on lung function in adult Peruvian women:
-        A randomized controlled trial'
-      authors:
-      - Emetu SA
-      - Yang M
-      - Nicolaou L
-      - '**Kephart JL**'
-      - Fandiño-Del-Río M
-      - Wise RA
-      - Williams KN
-      - Steenland K
-      - Koehler K
-      - Checkley W
-      journal: Under review
     - title: Non-optimal temperature and diabetes mellitus mortality in 329 Latin American cities
       authors:
       - Rangel-Moreno K
