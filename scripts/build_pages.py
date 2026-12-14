@@ -9,7 +9,8 @@ from pathlib import Path
 
 import yaml
 
-from cvlib import PI, has_star, is_current, mentored_people, person_name, plain_author, split_course, trainees
+from cvlib import (PI, has_star, is_current, journal_ref, mentored_people, person_name, plain_author,
+                   split_course, trainees)
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "_generated"
@@ -50,9 +51,10 @@ def pub_html(p):
     doi = p.get("doi")
     link = f"https://doi.org/{doi}" if doi else None
     t = f'<a href="{link}">{title}</a>' if link else title
-    venue = esc(p.get("journal", ""))
-    year = p.get("date", "")
-    meta = f"<em>{venue}</em>" + (f" ({year})" if year else "")
+    journal = str(p.get("journal", "")).strip()
+    ref = journal_ref(p)  # 'Journal. 2023;7(12):e976-e984', same rule as the PDF
+    rest = ref[len(journal):] if journal and ref.startswith(journal) else ""
+    meta = f"<em>{esc(journal)}</em>{esc(rest)}." if rest else f"<em>{esc(journal or ref)}</em>"
     extra = f'<div class="pub-note">{esc(p["summary"])}</div>' if p.get("summary") else ""
     return (f'<div class="pub"><div class="pub-title">{t}</div>'
             f'<div class="pub-authors">{author_html(p["authors"], trainees(p, PEOPLE))}</div>'

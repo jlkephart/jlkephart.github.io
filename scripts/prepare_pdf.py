@@ -27,7 +27,8 @@ from pathlib import Path
 import yaml
 
 from cvlib import (GROUP_NEXT, GROUP_START, LABEL_GRANT, LABEL_SUBHEAD, PI, RIGHT, SUBLINE,
-                   has_star, is_course_code, mentored_people, plain_author, split_course, trainees)
+                   has_star, is_course_code, journal_ref, mentored_people, plain_author,
+                   split_course, trainees)
 
 ROOT = Path(__file__).resolve().parent.parent
 BUILD = ROOT / "_build"
@@ -74,12 +75,10 @@ def cite_author(a, trainee):
 
 
 def citation(p, marked):
-    """'Authors. Title. Journal. Year. doi:...' as one line."""
+    """'Authors. Title. Journal. Year;Vol(Issue):Pages. doi:...' as one line."""
     authors = ", ".join(cite_author(a, plain_author(a) in marked) for a in p["authors"])
     parts = [sentence(authors), sentence(p["title"])]
-    venue = str(p.get("journal", "")).strip()
-    if p.get("date"):
-        venue = f"{venue}. {p['date']}" if venue else str(p["date"])
+    venue = journal_ref(p)
     if venue:
         parts.append(sentence(venue))
     if p.get("doi"):

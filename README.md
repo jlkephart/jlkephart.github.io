@@ -56,6 +56,11 @@ The header comment of `cv.yml` has a short version of these.
 
 **Publications** (`Peer-Reviewed Publications`, `Manuscripts Under Review`)
 - `'**Kephart JL**'` bolds the PI; a trailing `\*` on an author marks co-first/co-senior authorship.
+- Published papers carry `journal`, `date` (year), `doi`, and quoted `volume`, `issue`, `pages` (page
+  range or article number). Both the site and the PDF print them AMA-style via `journal_ref` in
+  `scripts/cvlib.py`: `Journal. 2023;7(12):e976-e984.` In-press papers use `journal: Thorax (in press)`
+  with a year and no DOI/volume until they're out; then copy volume/issue/pages from the journal page or
+  Crossref (`https://api.crossref.org/works/<doi>`).
 - **Trainee underlines are automatic** (`scripts/cvlib.py`, used by both the PDF and the website): an
   author is underlined when they match someone in any `Mentoring: ...` section (same first initial;
   surname equal to the person's last name or the first part of a compound surname) and the paper's year

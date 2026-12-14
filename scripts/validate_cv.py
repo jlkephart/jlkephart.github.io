@@ -19,7 +19,8 @@ LIST_DATE = r"\d{4}(-(\d{4}|[Pp]resent))?(, \d{4}(-(\d{4}|[Pp]resent))?)*"
 GRANT_DATE = r"\d{2}/\d{2}/\d{4}-\d{2}/\d{2}/\d{4}|" + LIST_DATE
 
 PUB = {"required": {"title", "authors", "journal"},
-       "allowed": {"title", "authors", "journal", "date", "doi", "summary", "mentees", "not_mentees"}}
+       "allowed": {"title", "authors", "journal", "date", "doi", "volume", "issue", "pages",
+                   "summary", "mentees", "not_mentees"}}
 RULES = {  # section name (exact or prefix) -> fields; first match wins
     "Education": {"required": {"institution", "degree", "end_date"},
                   "allowed": {"institution", "area", "degree", "end_date", "highlights"}},

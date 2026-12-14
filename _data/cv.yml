@@ -198,6 +198,9 @@ cv:
       - '**Kephart JL**'
       - Western B
       doi: 10.1038/s41467-026-78012-y
+      volume: '17'
+      issue: '1'
+      pages: '11022'
       journal: Nature Communications
       date: 2026
     - title: Heterogeneity in Flood Hazard Exposure in 363 Latin American Cities
@@ -215,10 +218,12 @@ cv:
       - Alazraqui M
       - Rodriguez DA
       doi: 10.34133/ehs.0567
+      volume: '12'
+      pages: '0567'
       journal: Ecosystem Health and Sustainability
       date: 2026
       mentees: Xu J
-    - title: Ambient temperature and homicide mortality in 307 Latin American cities
+    - title: 'Ambient temperature and homicide mortality in 307 Latin American cities: A case time series design'
       authors:
       - Lopes de Moraes S
       - Rodriguez DA
@@ -238,6 +243,8 @@ cv:
       - Sanchez BN
       - Gouveia N
       doi: 10.1016/j.envres.2026.124083
+      volume: '297'
+      pages: '124083'
       journal: Environmental Research
       date: 2026
       mentees: Rangel Moreno K
@@ -246,6 +253,9 @@ cv:
       - '**Kephart JL**'
       - Bilal U
       doi: 10.1038/s41591-025-04120-9
+      volume: '32'
+      issue: '2'
+      pages: '390-391'
       journal: Nature Medicine
       date: 2026
     - title: 'Cooking with liquefied petroleum gas or biomass and quality of life: Results from a randomized controlled
@@ -266,6 +276,9 @@ cv:
       - Koehler K
       - Checkley W
       doi: 10.1155/ina/9936046
+      volume: '2026'
+      issue: '1'
+      pages: '9936046'
       journal: Indoor Air
       date: 2026
     - title: Urban and Socioeconomic Disparities in PM2.5 Exposure Across 340 Latin American Cities
@@ -282,6 +295,9 @@ cv:
       - Miranda JJ
       - Carrasco-Escobar G
       doi: 10.1088/1748-9326/ae20a4
+      volume: '20'
+      issue: '12'
+      pages: '124044'
       journal: Environmental Research Letters
       date: 2025
     - title: Dietary polyphenols and inflammatory markers in rural adult women in Puno, Peru
@@ -300,6 +316,9 @@ cv:
       - Lamuela-Raventós RM
       - Checkley W
       doi: 10.1016/j.tjnut.2025.10.008
+      volume: '155'
+      issue: '12'
+      pages: '4540-4548'
       journal: The Journal of Nutrition
       date: 2025
     - title: Voucher-based liquefied petroleum gas subsidies achieve nearly exclusive clean fuel use when affordable
@@ -315,6 +334,8 @@ cv:
       - Harvey SA
       - Checkley W
       doi: 10.1016/j.esd.2025.101820
+      volume: '88'
+      pages: '101820'
       journal: Energy for Sustainable Development
       date: 2025
     - title: Future temperature-related mortality in Latin American cities under climate change and population scenarios
@@ -334,6 +355,8 @@ cv:
       - Rodriguez DA
       - and SALURBAL Project
       doi: 10.1016/j.envint.2025.109694
+      volume: '202'
+      pages: '109694'
       journal: Environment International
       date: 2025
       mentees: Jaffe A
@@ -351,6 +374,9 @@ cv:
       - Yannone I
       - Rodriguez DA
       doi: 10.1038/s44284-025-00279-x
+      volume: '2'
+      issue: '9'
+      pages: '897-906'
       journal: Nature Cities
       date: 2025
     - title: Social disparities in neighborhood flood exposure in 44,698 urban neighborhoods in Latin America
@@ -368,6 +394,9 @@ cv:
       - Diez Roux AV
       - SALURBAL-Climate Project
       doi: 10.1038/s44284-025-00203-3
+      volume: '2'
+      issue: '3'
+      pages: '246-253'
       journal: Nature Cities
       date: 2025
       mentees: Rangel Moreno K; Shingara E
@@ -387,6 +416,9 @@ cv:
       - '**Kephart JL**'
       - Rodríguez DA
       doi: 10.1038/s41598-024-73521-6
+      volume: '14'
+      issue: '1'
+      pages: '23145'
       journal: Scientific Reports
       date: 2024
     - title: 'Climate hazards in Latin American cities: Understanding the role of the social and built environments
@@ -404,6 +436,8 @@ cv:
       - Gouveia N
       - Diez Roux AV
       doi: 10.1016/j.crm.2024.100625
+      volume: '45'
+      pages: '100625'
       journal: Climate Risk Management
       date: 2024
     - title: Short-term associations between fine particulate air pollution and cardiovascular and respiratory mortality
@@ -420,6 +454,8 @@ cv:
       - Sanchez B
       - Yamada G
       doi: 10.1016/j.scitotenv.2024.171073
+      volume: '920'
+      pages: '171073'
       journal: Science of the Total Environment
       date: 2024
     - title: Tackling heat-related mortality in aging populations
@@ -427,6 +463,9 @@ cv:
       - '**Kephart JL**'
       - Okoye SM
       doi: 10.1038/s41591-024-02919-6
+      volume: '30'
+      issue: '5'
+      pages: '1247-1248'
       journal: Nature Medicine
       date: 2024
     - title: Adolescent mental distress in the wake of climate disasters
@@ -436,6 +475,8 @@ cv:
       - Chernak ED
       - '**Kephart JL**'
       doi: 10.1016/j.pmedr.2024.102651
+      volume: '39'
+      pages: '102651'
       journal: Preventive Medicine Reports
       date: 2024
       summary: Media coverage by TIME, HealthDay, and Tech Times
@@ -452,6 +493,9 @@ cv:
       - Bilal U
       - Diez Roux AV
       doi: 10.1016/S2542-5196(23)00237-1
+      volume: '7'
+      issue: '12'
+      pages: 'e976-e984'
       journal: The Lancet Planetary Health
       date: 2023
     - title: 'Greenness and excess deaths from heat in 323 Latin American cities: Do associations vary according
@@ -470,6 +514,8 @@ cv:
       - Diez Roux AV
       - Rodriguez DA
       doi: 10.1016/j.envint.2023.108230
+      volume: '180'
+      pages: '108230'
       journal: Environment International
       date: 2023
     - title: 'Testing the effectiveness of household fuel conservation strategies: Policy implications for increasing
@@ -482,6 +528,8 @@ cv:
       - Hartinger SM
       - Checkley W
       doi: 10.1016/j.envint.2023.108223
+      volume: '180'
+      pages: '108223'
       journal: Environment International
       date: 2023
     - title: 'Effects of a household air pollution intervention using liquefied petroleum gas stoves, continuous
@@ -498,6 +546,9 @@ cv:
       - Koehler K
       - Checkley W
       doi: 10.1017/S1368980023000320
+      volume: '26'
+      issue: '8'
+      pages: '1686-1695'
       journal: Public Health Nutrition
       date: 2023
     - title: Sustained use of liquefied petroleum gas following one year of free fuel and behavioral support in
@@ -511,6 +562,8 @@ cv:
       - Harvey SA
       - Checkley W
       doi: 10.1016/j.esd.2023.01.005
+      volume: '73'
+      pages: '13-22'
       journal: Energy for Sustainable Development
       date: 2023
     - title: Modification of temperature-related human mortality by area-level socioeconomic and demographic characteristics
@@ -530,12 +583,17 @@ cv:
       - Diez Roux AV
       - Rodríguez DA
       doi: 10.1016/j.socscimed.2022.115526
+      volume: '317'
+      pages: '115526'
       journal: Social Science and Medicine
       date: 2023
     - title: Rise in ambient temperature is associated with increased mortality in Latin America
       authors:
       - '**Kephart JL**'
       doi: 10.1038/s41591-022-01893-1
+      volume: '28'
+      issue: '8'
+      pages: '1552-1553'
       journal: Nature Medicine
       date: 2022
     - title: City-level impact of extreme temperatures and mortality in Latin America
@@ -553,6 +611,9 @@ cv:
       - Diez Roux AV
       - Rodríguez DA
       doi: 10.1038/s41591-022-01872-6
+      volume: '28'
+      issue: '8'
+      pages: '1700-1705'
       journal: Nature Medicine
       date: 2022
       summary: Media coverage by Science News, BBC News World Service, Nature News and multiple major news outlets
@@ -574,9 +635,12 @@ cv:
       - Koehler K
       - Checkley W
       doi: 10.1289/EHP10054
+      volume: '130'
+      issue: '5'
+      pages: '057007'
       journal: Environmental Health Perspectives
       date: 2022
-    - title: Ambient temperature and birthweight in Latin American cities
+    - title: Ambient temperature and term birthweight in Latin American cities
       authors:
       - Bakhtsiyarava M
       - Ortigoza A
@@ -587,6 +651,8 @@ cv:
       - Rodriguez J
       - Diez Roux AV
       doi: 10.1016/j.envint.2022.107412
+      volume: '167'
+      pages: '107412'
       journal: Environment International
       date: 2022
     - title: 'The effect of population mobility on COVID-19 incidence in 314 Latin American cities: a longitudinal
@@ -602,6 +668,9 @@ cv:
       - Rodríguez DA
       - Diez Roux AV
       doi: 10.1016/S2589-7500(21)00174-6
+      volume: '3'
+      issue: '11'
+      pages: 'e716-e722'
       journal: The Lancet Digital Health
       date: 2021
       summary: Cited in the CDC COVID-19 Science Update (Edition 104) and in two articles from a major news outlet
@@ -615,6 +684,9 @@ cv:
       - Caiaffa WT
       - Diez Roux AV
       doi: 10.1007/s11524-020-00509-8
+      volume: '98'
+      issue: '3'
+      pages: '428-432'
       journal: Journal of Urban Health
       date: 2021
     - title: 'Ambient fine particulate matter in Latin American cities: levels, population exposure, and associated
@@ -632,6 +704,8 @@ cv:
       - Rodriguez D
       - Diez Roux AV
       doi: 10.1016/j.scitotenv.2021.145035
+      volume: '772'
+      pages: '145035'
       journal: Science of the Total Environment
       date: 2021
     - title: Nitrogen dioxide exposures from LPG stoves in a cleaner-cooking intervention trial
@@ -648,6 +722,8 @@ cv:
       - Checkley W
       - Koehler K
       doi: 10.1016/j.envint.2020.106196
+      volume: '146'
+      pages: '106196'
       journal: Environment International
       date: 2021
     - title: 'Effects of a Household Air Pollution Intervention with Liquefied Petroleum Gas on Cardiopulmonary
@@ -671,6 +747,9 @@ cv:
       - Chartier RT
       - Koehler K
       doi: 10.1164/rccm.202006-2319OC
+      volume: '203'
+      issue: '11'
+      pages: '1386-1397'
       journal: American Journal of Respiratory and Critical Care Medicine
       date: 2021
     - title: 'Household air pollution and blood markers of inflammation: a cross-sectional analysis'
@@ -684,6 +763,9 @@ cv:
       - Koehler K
       - Checkley W
       doi: 10.1111/ina.12814
+      volume: '31'
+      issue: '5'
+      pages: '1509-1521'
       journal: Indoor Air
       date: 2021
     - title: 'Indoor air pollution concentrations and cardiometabolic health across four diverse settings in Peru:
@@ -697,6 +779,9 @@ cv:
       - Gilman RH
       - Checkley W
       doi: 10.1186/s12940-020-00612-y
+      volume: '19'
+      issue: '1'
+      pages: '59'
       journal: Environmental Health
       date: 2020
     - title: Nitrogen dioxide exposures from biomass cookstoves in the Peruvian Andes
@@ -712,6 +797,9 @@ cv:
       - Checkley W
       - Koehler K
       doi: 10.1111/ina.12653
+      volume: '30'
+      issue: '4'
+      pages: '735-744'
       journal: Indoor Air
       date: 2020
     - title: 'Exploring the impact of a liquefied petroleum gas intervention on time use in rural Peru: A mixed
@@ -726,6 +814,8 @@ cv:
       - Checkley W
       - CHAP trial Investigators
       doi: 10.1016/j.envint.2020.105932
+      volume: '145'
+      pages: '105932'
       journal: Environment International
       date: 2020
     - title: 'Beyond cost: Exploring fuel choices and the socio-cultural dynamics of liquefied petroleum gas stove
@@ -740,6 +830,8 @@ cv:
       - Checkley W
       - Harvey S
       doi: 10.1016/j.erss.2020.101591
+      volume: '66'
+      pages: '101591'
       journal: Energy Research and Social Science
       date: 2020
     - title: 'Use of liquefied petroleum gas in Puno, Peru: Fuel needs under conditions of free fuel and near-exclusive
@@ -754,6 +846,8 @@ cv:
       - Harvey S
       - Checkley W
       doi: 10.1016/j.esd.2020.07.011
+      volume: '58'
+      pages: '150-157'
       journal: Energy for Sustainable Development
       date: 2020
     - title: Household air pollution exposure and associations with household characteristics among biomass cookstove
@@ -767,6 +861,8 @@ cv:
       - Checkley W
       - Koehler K
       doi: 10.1016/j.envres.2020.110028
+      volume: '191'
+      pages: '110028'
       journal: Environmental Research
       date: 2020
     - title: Comparison of next-generation portable pollution monitors to measure exposure to PM2.5 from household
@@ -781,6 +877,9 @@ cv:
       - '**Kephart JL**'
       - et al
       doi: 10.1111/ina.12638
+      volume: '30'
+      issue: '3'
+      pages: '445-458'
       journal: Indoor Air
       date: 2020
     - title: An evaluation of the Fondo de Inclusión Social Energético program to promote access to liquefied petroleum
@@ -798,6 +897,8 @@ cv:
       - Chiang M
       - Checkley W
       doi: 10.1016/j.esd.2018.06.001
+      volume: '46'
+      pages: '82-93'
       journal: Energy for Sustainable Development
       date: 2018
     - title: 'Effects of a liquefied petroleum gas stove intervention on pollutant exposure and adult cardiopulmonary
@@ -819,6 +920,9 @@ cv:
       - Gonzales GF
       - Checkley W
       doi: 10.1186/s13063-017-2179-x
+      volume: '18'
+      issue: '1'
+      pages: '518'
       journal: Trials
       date: 2017
     Manuscripts Under Review:
