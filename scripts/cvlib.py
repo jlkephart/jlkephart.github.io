@@ -102,11 +102,13 @@ def trainees(pub, people):
 
 
 def journal_ref(pub):
-    """AMA/Vancouver-style source line, without a final period, shared by the site and the PDF:
-    'Journal. 2023;7(12):e976-e984', 'Journal. 2025;202:109694', or 'Journal. 2026' when the
-    volume isn't known yet (e.g. in press). Uses the journal, date, volume, issue, pages fields."""
+    """AMA/Vancouver-style source line with the year in parentheses for visibility, without a final
+    period, shared by the site and the PDF: 'Journal. (2023);7(12):e976-e984',
+    'Journal. (2025);202:109694', or 'Journal. (2026)' when the volume isn't known yet (in press).
+    Uses the journal, date, volume, issue, pages fields."""
     journal = str(pub.get("journal", "")).strip()
     year = str(pub.get("date", "")).strip()
+    year = f"({year})" if year else ""
     vol, issue, pages = (str(pub.get(k, "")).strip() for k in ("volume", "issue", "pages"))
     ref = year
     if vol:
