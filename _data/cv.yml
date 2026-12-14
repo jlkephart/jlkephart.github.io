@@ -926,6 +926,17 @@ cv:
       journal: Trials
       date: 2017
     Manuscripts Under Review:
+    - title: Delineating Hydrogeomorphic Floodplains in 371 Latin American Cities using 30m FABDEM Terrain Model
+      authors:
+      - Xu J
+      - Dronova I
+      - Tinoco V
+      - '**Kephart JL**'
+      - Rodríguez Sánchez JP
+      - Uribe Aguado J
+      - Rodriguez DA
+      journal: Under review
+      mentees: Xu J
     - title: Indoor temperature in dwellings and its association with cardiovascular and respiratory health in the
         general population. A scoping review to inform potential adaptation measures for climate change
       authors:
