@@ -926,6 +926,22 @@ cv:
       journal: Trials
       date: 2017
     Manuscripts Under Review:
+    - title: 'Population exposure to landscape fire smoke in urban areas: a study of 361 Latin American cities'
+      authors:
+      - Ayala S
+      - Yamada G
+      - Morales R
+      - Gouveia N
+      - Buralli R
+      - Ruiz-Rudolph P
+      - Nazzal C
+      - Alfaro T
+      - Lagos R
+      - Muñoz MP
+      - Yohannessen K
+      - Diez Roux AV
+      - '**Kephart JL**'
+      journal: Under review
     - title: Delineating Hydrogeomorphic Floodplains in 371 Latin American Cities using 30m FABDEM Terrain Model
       authors:
       - Xu J
